@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "division": {
+    "namespace": "https://example.org/division#"
+  },
+  "catalog": {
+    "sha256": "c6917c067151f17eea999bc6c6b747ddc7a01628bee5419bfd922cba2a073aad"
+  },
+  "sources": [
+    {
+      "id": "acme/ledger-api",
+      "origin": "registered",
+      "url": "https://github.com/acme/ledger-api",
+      "commit": "1111111111111111111111111111111111111111",
+      "stale": false,
+      "status": "available",
+      "reason": null,
+      "leftOut": {
+        "inferred": 0,
+        "noUsageKind": 0,
+        "noCoveredEvidence": 0
+      },
+      "nodes": [
+        {
+          "iri": "https://example.org/payments-api#adr-1",
+          "label": "Use PostgreSQL for the ledger",
+          "kind": "https://ontology-kit.dev/schema#decision",
+          "denotes": null,
+          "designStatus": "https://ontology-kit.dev/schema#accepted"
+        },
+        {
+          "iri": "https://example.org/payments-api#api",
+          "label": "Payments API",
+          "kind": "https://ontology-kit.dev/schema#component",
+          "denotes": null,
+          "designStatus": null
+        },
+        {
+          "iri": "https://example.org/payments-api#ledger-db",
+          "label": "Ledger database",
+          "kind": "https://ontology-kit.dev/schema#dependency",
+          "denotes": null,
+          "designStatus": null
+        }
+      ],
+      "records": [
+        {
+          "type": "decision",
+          "id": "https://example.org/payments-api#adr-1",
+          "evidence": [
+            {
+              "path": "docs/adr/0001-use-postgres.md",
+              "startLine": 1,
+              "endLine": 8,
+              "blobId": "dddddddddddddddddddddddddddddddddddddddd",
+              "lineCount": 8,
+              "role": "selected-document"
+            }
+          ]
+        },
+        {
+          "type": "assertion",
+          "id": "https://example.org/payments-api#assertion-1",
+          "subject": "https://example.org/payments-api#api",
+          "relationship": "https://ontology-kit.dev/schema#dependsOn",
+          "object": "https://example.org/payments-api#ledger-db",
+          "basis": "direct",
+          "evidence": [
+            {
+              "path": "compose.yml",
+              "startLine": 2,
+              "endLine": 4,
+              "blobId": "cccccccccccccccccccccccccccccccccccccccc",
+              "lineCount": 6,
+              "role": "deployment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incomra/coi-division-source-202612211254",
+      "origin": "registered",
+      "url": "https://github.com/incomra/coi-division-source-202612211254",
+      "commit": "e2dbee2c589c2af45718f83e2c52f5f514b8151f",
+      "stale": false,
+      "status": "available",
+      "reason": null,
+      "leftOut": {
+        "inferred": 0,
+        "noUsageKind": 0,
+        "noCoveredEvidence": 0
+      },
+      "nodes": [
+        {
+          "iri": "https://example.org/payments-api#adr-1",
+          "label": "Use PostgreSQL for the ledger",
+          "kind": "https://ontology-kit.dev/schema#decision",
+          "denotes": null,
+          "designStatus": "https://ontology-kit.dev/schema#accepted"
+        },
+        {
+          "iri": "https://example.org/payments-api#api",
+          "label": "Payments API",
+          "kind": "https://ontology-kit.dev/schema#component",
+          "denotes": null,
+          "designStatus": null
+        },
+        {
+          "iri": "https://example.org/payments-api#ledger-db",
+          "label": "Ledger database",
+          "kind": "https://ontology-kit.dev/schema#dependency",
+          "denotes": null,
+          "designStatus": null
+        }
+      ],
+      "records": [
+        {
+          "type": "decision",
+          "id": "https://example.org/payments-api#adr-1",
+          "evidence": [
+            {
+              "path": "docs/adr/0001-use-postgres.md",
+              "startLine": 1,
+              "endLine": 8,
+              "blobId": "3138fb3d037520ecd06c6df1569536e46b7441ad",
+              "lineCount": 8,
+              "role": "selected-document"
+            }
+          ]
+        },
+        {
+          "type": "assertion",
+          "id": "https://example.org/payments-api#assertion-1",
+          "subject": "https://example.org/payments-api#api",
+          "relationship": "https://ontology-kit.dev/schema#dependsOn",
+          "object": "https://example.org/payments-api#ledger-db",
+          "basis": "direct",
+          "evidence": [
+            {
+              "path": "compose.yml",
+              "startLine": 2,
+              "endLine": 4,
+              "blobId": "d371cc86562b8aa0c5262797b99fd5071da07e10",
+              "lineCount": 6,
+              "role": "deployment"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
